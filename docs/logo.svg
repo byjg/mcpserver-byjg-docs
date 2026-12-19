@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">ByJG Docs MCP Server</title>
+  <desc id="desc">A blue documentation page searched by a navy lens, with an amber spark for the AI assistant.</desc>
+
+  <!-- On a dark page the navy is hard to read: the lens gets lighter -->
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .ink { stroke: #E6EDF3; }
+    }
+  </style>
+
+  <!-- A documentation page, searched by a lens; the spark is the AI assistant asking. -->
+  <path d="M42 22 H112 L144 54 V156 C144 163 139 168 132 168 H42 C35 168 30 163 30 156 V34 C30 27 35 22 42 22 Z" fill="#0EA5E9"/>
+  <path d="M112 22 V46 C112 51 115 54 120 54 H144 Z" fill="#7DD3FC"/>
+  <path d="M50 66 H98 M50 88 H90 M50 110 H76 M50 132 H70" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="124" cy="122" r="36" fill="#FFFFFF" fill-opacity="0.92"/>
+  <circle class="ink" cx="124" cy="122" r="36" fill="none" stroke="#0F2A44" stroke-width="12"/>
+  <path class="ink" d="M151 149 L176 174" fill="none" stroke="#0F2A44" stroke-width="16" stroke-linecap="round"/>
+  <path d="M0 -1 C0.15 -0.25 0.25 -0.15 1 0 C0.25 0.15 0.15 0.25 0 1 C-0.15 0.25 -0.25 0.15 -1 0 C-0.25 -0.15 -0.15 -0.25 0 -1 Z" transform="translate(124 122) scale(20)" fill="#F59E0B"/>
+</svg>

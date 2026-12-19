@@ -5,6 +5,8 @@ tags: [ai, python, docker]
 
 # ByJG Docs MCP Server
 
+![ByJG Docs MCP Server: a documentation page searched by a lens](docs/logo.svg)
+
 An [MCP](https://modelcontextprotocol.io) server that gives AI assistants
 semantic search over the documentation of every ByJG open source project --
 the same content published at [opensource.byjg.com](https://opensource.byjg.com).
